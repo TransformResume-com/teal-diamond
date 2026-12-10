@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/teal-diamond?ref=github)
 
-![Teal Diamond template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a209c0-1caf-728a-839a-06a35a9f9be3/1796439693451.webp)
+![Teal Diamond](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a209c0-1caf-728a-839a-06a35a9f9be3/1796439693451.webp)
 
 [Download the sample PDF](teal-diamond.pdf)
 
