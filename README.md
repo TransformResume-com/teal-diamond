@@ -17,6 +17,14 @@ A fresh one-page resume with a teal bold name, a warm headline, diamond-badge se
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+A fresh one-page resume with a teal bold name, a warm headline, diamond-badge section titles and outlined skill pills.
+
+## Keywords
+
+Teal Diamond resume template, Teal Diamond resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
